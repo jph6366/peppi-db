@@ -1,0 +1,17 @@
+name = "PeppiDB"
+uuid = "445a1418-453a-476a-ac9a-e4c5549e508f"
+version = "0.1.1"
+authors = ["jackson hardee"]
+
+[deps]
+Arrow = "69666777-d1a9-59fb-9406-91d4454c9d45"
+Distributed = "8ba89e20-285c-5b6f-9357-94700520ee1b"
+JSON = "682c06a0-de6a-54ab-a142-c8b1cf79cde6"
+JlrsCore = "29be08bc-e5fd-4da2-bbc1-72011c6ea2c9"
+MD5 = "6ac74813-4b46-53a4-afec-0b5dc9d7885c"
+PyCall = "438e738f-606a-5dbb-bf0a-cddfbfd45ab0"
+StatsBase = "2913bbd2-ae8a-5f71-8c99-4fb6c76f3a91"
+p7zip_jll = "3f19e933-33d8-53b3-aaab-bd5110c3b7a0"
+
+[compat]
+JlrsCore = "0.3.0"
